@@ -23,6 +23,7 @@
 - [番茄免费小说真免费吗？广告解锁与书单筛选实用技巧](https://kkaaas.github.io/p-287496.html) — [原文直达](http://baike.sxntmg.cn/p-92820-f0-E795AAE88C84E5858DE8B4B9E5B08FE8AFB4E5AE9EE794A8E68A80E5B7A7.html)
 - [死亡笔记风格解析：为何它至今仍被讨论](https://kkaaas.github.io/p-284742.html) — [原文直达](http://tv.ucibwv.cn/p-92821-f2-E6ADBBE4BAA1E7AC94E8AEB0E58AA8E6BCABE5858DE8B4B9E9AB98E6B885E59CA8E7BABFE8A782E79C8BE9A38EE6A0BCE8A7A3E69E90.html)
 - [死亡笔记同类作品横向推荐清单](https://kkaaas.github.io/p-284741.html) — [原文直达](http://tv.ucibwv.cn/p-92821-f1-E6ADBBE4BAA1E7AC94E8AEB0E58AA8E6BCABE5858DE8B4B9E9AB98E6B885E59CA8E7BABFE8A782E79C8BE5908CE7B1BBE68EA8E88D90.html)
+- [我的天才女友结局解析：莱农烧掉手稿到底意味着什么](https://kkaaas.github.io/p-315641.html) — [原文直达](http://tv.jqvpre.cn/p-124105-E5A4A9E6898DE5A5B3E58F8BE7BB93E5B180E8A7A3E69E90.html)
 - [《这一秒过火结局是什么意思》解析：网络热梗背后的真实来源与解读](https://kkaaas.github.io/p-315440.html) — [原文直达](https://nnlubnv.cn/p-124104-E8BF99E4B880E7A792E8BF87E781ABE7BB93E5B180E698AFE4BB80E4B988E6848FE6809D.html)
 - [大唐妖探：2021年古装悬疑剧完整演员表盘点与角色特质分析](https://kkaaas.github.io/p-315403.html) — [原文直达](https://gejawmb.cn/p-124176-E5A4A7E59490E5A696E68EA2E6BC94E59198E8A1A8E5908DE58D95.html)
 - [奥德赛演员表亚洲面孔：清晰梳理这部科幻剧集的真实卡司](https://kkaaas.github.io/p-315402.html) — [原文直达](https://gejawmb.cn/p-124159-E5A5A5E5BEB7E8B59BE6BC94E59198E8A1A8E4BA9AE6B4B2E99DA2E5AD94.html)
@@ -47,7 +48,6 @@
 - [悬案剧情分集介绍：2024年度最热刑侦美剧的深度拆解与盘点](https://kkaaas.github.io/p-315143.html) — [原文直达](https://zohpjtj.cn/p-124129-E682ACE6A188E589A7E68385E58886E99B86E4BB8BE7BB8D.html)
 - [御廷谣电视剧剧情走向与平台索引全解析](https://kkaaas.github.io/p-315142.html) — [原文直达](https://zohpjtj.cn/p-124113-E5BEA1E5BBB7E8B0A3E589A7E68385E794B5E8A786E78CAB.html)
 - [雀骨结局解析：大团圆外壳下的三处硬伤与一个真答案](https://kkaaas.github.io/p-315129.html) — [原文直达](https://vchtqds.cn/p-124120-E99B80E9AAA8E7BB93E5B180E8A7A3E69E90.html)
-- [电视剧《小芳》演员表全解：新晋实力派与老戏骨的跨界碰撞](https://kkaaas.github.io/p-315115.html) — [原文直达](https://snlkjfh.cn/p-124132-E5B08FE88AB3E6BC94E59198E8A1A8E4BB8BE7BB8D.html)
 
 ## 全网合作新站与专题索引
 
@@ -65,7 +65,7 @@
 - [永劫无间捏脸数据分享网站与同类工具横向对比评测](http://tool.ucibwv.cn/p-107620-f2-E6B0B8E58AABE697A0E997B4E68D8FE884B8E695B0E68DAEE58886E4BAABE7BD91E7AB99E4BDBFE794A8E69599E7A88B.html)
 - [新版红楼梦常见问题直接答案：5大搜索热点精准解答](http://wen.ucibwv.cn/p-88063-f2-E696B0E78988E7BAA2E6A5BCE6A2A6E5AE9EE794A8E696B9E6B395.html)
 - [凡人修仙传极阴结局怎么选：版本差异与观众偏好深度报告](http://baike.ucibwv.cn/p-108755-f2-E587A1E4BABAE4BFAEE4BB99E4BCA0E69E81E998B4E7BB93E5B180E6808EE4B988E98089.html)
-- [《御廷谣》播出后真实结局解析：顾惜朝何处安归](http://tv.ucibwv.cn/p-124246-E5BEA1E5BBB7E8B0A3E68980E69C89E7BB93E5B180E8A7A3E69E90.html)
+- [功夫女足剧情结局走向预测：类型框架决定叙事边界](http://tv.ucibwv.cn/p-124588-E58A9FE5A4ABE5A5B3E8B6B3E589A7E68385E7BB93E5B180.html)
 - [电饭煲蛋糕家常做法：网友真实问题直接答案](http://cai.vtvvkd.cn/p-110787-f2-E794B5E9A5ADE785B2E89B8BE7B395E79A84E588B6E4BD9CE696B9E6B395E5928CE6ADA5E9AAA4E8A786E9A291E5AEB6E5B8B8E5819AE6B395.html)
 - [免费AI写作工具发展脉络与常见问题完整解答](http://tool.vtvvkd.cn/p-91881-f2-E5858DE8B4B9aiE58699E4BD9CE5B7A5E585B7E5A4A7E585A8E5B8B8E8A781E997AEE9A298.html)
 - [一边摸一边舔是什么意思？揭秘网络流行语的真实出处与文化背景](http://wen.vtvvkd.cn/p-123642-E4B880E8BEB9E691B8E4B880E8BEB9E88894E698AFE4BB80E4B988E6848FE6809DE5958A.html)
@@ -80,4 +80,4 @@
 - [WiFi连不上提示密码错误？搞懂认证原理才能根治](http://tool.jqvpre.cn/p-91949-wifiE8BF9EE4B88DE4B88AE6808EE4B988E58A9EE5AF86E7A081E99499E8AFAF.html)
 - [肌肤的纹理到底有几种？搞懂皮沟皮丘再谈护肤](http://wen.jqvpre.cn/p-87702-E8828CE882A4E79A84E7BAB9E79086.html)
 - [太荒吞天诀 结局是核心亮点与细节深度解析](http://baike.jqvpre.cn/p-92305-f2-E5A4AAE88D92E5909EE5A4A9E8AF80E7BB93E5B180E698AFE8AFA6E7BB86E8A7A3E69E90.html)
-- [奥德赛免费观看完整版中文字幕靠谱吗？真实口碑与避坑清单](http://tv.jqvpre.cn/p-106767-f2-E5A5A5E5BEB7E8B59BE5858DE8B4B9E8A782E79C8BE5AE8CE695B4E78988E4B8ADE69687E5AD97E5B995E58FA3E7A291E8AF84E4BBB7.html)
+- [我的天才女友结局解析：莱农烧掉手稿到底意味着什么](http://tv.jqvpre.cn/p-124105-E5A4A9E6898DE5A5B3E58F8BE7BB93E5B180E8A7A3E69E90.html)
