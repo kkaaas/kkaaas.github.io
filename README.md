@@ -1,6 +1,6 @@
 # 全网热门影视、实用工具与生活攻略精选导航
 
-> 每日同步全网高热度影视剧集解析、免费在线计算工具、生活避坑指南与家常菜谱权威合集。（自动同步更新于 **2026-12-20**）
+> 每日同步全网高热度影视剧集解析、免费在线计算工具、生活避坑指南与家常菜谱权威合集。（自动同步更新于 **2026-12-21**）
 
 - 在线网页版直达：**[https://kkaaas.github.io/](https://kkaaas.github.io/)**
 - 最新收录与新站导航：**[https://kkaaas.github.io/latest.html](https://kkaaas.github.io/latest.html)**
@@ -23,6 +23,8 @@
 - [番茄免费小说真免费吗？广告解锁与书单筛选实用技巧](https://kkaaas.github.io/p-287496.html) — [原文直达](http://baike.sxntmg.cn/p-92820-f0-E795AAE88C84E5858DE8B4B9E5B08FE8AFB4E5AE9EE794A8E68A80E5B7A7.html)
 - [死亡笔记风格解析：为何它至今仍被讨论](https://kkaaas.github.io/p-284742.html) — [原文直达](http://tv.ucibwv.cn/p-92821-f2-E6ADBBE4BAA1E7AC94E8AEB0E58AA8E6BCABE5858DE8B4B9E9AB98E6B885E59CA8E7BABFE8A782E79C8BE9A38EE6A0BCE8A7A3E69E90.html)
 - [死亡笔记同类作品横向推荐清单](https://kkaaas.github.io/p-284741.html) — [原文直达](http://tv.ucibwv.cn/p-92821-f1-E6ADBBE4BAA1E7AC94E8AEB0E58AA8E6BCABE5858DE8B4B9E9AB98E6B885E59CA8E7BABFE8A782E79C8BE5908CE7B1BBE68EA8E88D90.html)
+- [劳动仲裁怎么申请流程及费用：10年实操避坑指南](https://kkaaas.github.io/p-318605.html) — [原文直达](https://cormp.cn/p-127003-E58AB3E58AA8E4BBB2E8A381E6808EE4B988E794B3E8AFB7E6B581E7A88BE58F8AE8B4B9E794A8.html)
+- [高速ETC怎么办理最划算？避坑指南与选卡实测对比](https://kkaaas.github.io/p-318524.html) — [原文直达](https://mfzetur.cn/p-126959-E9AB98E9809FetcE6808EE4B988E58A9EE79086E69C80E58892E7AE97E79A84.html)
 - [发面蒸包子松软不塌做法大全：温度与时间决定成败](https://kkaaas.github.io/p-318370.html) — [原文直达](https://xdassum.cn/p-126531-E58F91E99DA2E892B8E58C85E5AD90E69DBEE8BDAFE4B88DE5A18CE5819AE6B395E5A4A7E585A8.html)
 - [九门剧情介绍分集介绍：老九门叙事逻辑与剧情拆解](https://kkaaas.github.io/p-318328.html) — [原文直达](https://gejawmb.cn/p-126958-E4B99DE997A8E589A7E68385E4BB8BE7BB8DE58886E99B86E4BB8BE7BB8D.html)
 - [地三鲜少油版的家常做法：原汁原味的营养健康调整](https://kkaaas.github.io/p-318253.html) — [原文直达](https://gaucptt.cn/p-126963-E59CB0E4B889E9B29CE5B091E6B2B9E78988E79A84E5AEB6E5B8B8E5819AE6B395.html)
@@ -46,8 +48,6 @@
 - [卤牛肉正宗香料配方表：川味卤牛肉核心香料克重与浸泡时长对照表](https://kkaaas.github.io/p-316901.html) — [原文直达](https://xjdiwiv.cn/p-126342-E58DA4E7899BE88289E6ADA3E5AE97E9A699E69699E9858DE696B9E8A1A8.html)
 - [奥德赛剧情深度解析：从神话原型到人性困境](https://kkaaas.github.io/p-316835.html) — [原文直达](https://jwqogwg.cn/p-124145-E5A5A5E5BEB7E8B59BE589A7E68385E6B7B1E5BAA6E8A7A3E69E90.html)
 - [黄焖鸡米饭家庭做法大全：三种经典口味的实操全流程](https://kkaaas.github.io/p-316828.html) — [原文直达](https://j2x8rbv.cn/p-126338-E9BB84E78496E9B8A1E7B1B3E9A5ADE5AEB6E5BAADE5819AE6B395E5A4A7E585A8.html)
-- [年会不能停2演员表全部名单：老戏骨与新生代的荧层碰撞](https://kkaaas.github.io/p-316800.html) — [原文直达](https://yhkcqvs.cn/p-124163-E5B9B4E4BC9AE4B88DE883BDE5819C2E6BC94E59198E8A1A8E585A8E983A8E5908DE58D95.html)
-- [热门悬疑剧类似推荐：2023-2024年度冷门佳作与主流大作深度对照](https://kkaaas.github.io/p-316752.html) — [原文直达](https://bbzbq.cn/p-125401-E783ADE997A8E682ACE79691E589A7E7B1BBE4BCBCE68EA8E88D90E69C89E593AAE4BA9B.html)
 
 ## 全网合作新站与专题索引
 
@@ -61,7 +61,7 @@
 - [哈莉奎茵：从马戏团小丑到DC反英雄的视觉进化史](http://wen.sxntmg.cn/p-88196-E59388E88E89E5A58EE88CB5.html)
 - [极品家丁章节推荐详细解析与常见问题](http://baike.sxntmg.cn/p-90819-f2-E69E81E59381E5AEB6E4B881E7ABA0E88A82E68EA8E88D90E8AFA6E7BB86E8A7A3E69E90.html)
 - [功夫女足在线观看完整版：真实影像背后的体育精神与争议](http://tv.sxntmg.cn/p-108910-E58A9FE5A4ABE5A5B3E8B6B3E59CA8E7BABFE8A782E79C8BE5AE8CE695B4E78988.html)
-- [日本女人毛片特效美白酱的家庭复刻与避坑指南](http://cai.ucibwv.cn/p-88121-E697A5E69CACE5A5B3E4BABAE6AF9BE78987.html)
+- [温天仁主理的川渝味道：干锅花菜的极致酥嫩与麻辣配方](http://cai.ucibwv.cn/p-88124-E6B8A9E5A4A9E4BB81.html)
 - [永劫无间捏脸数据分享网站与同类工具横向对比评测](http://tool.ucibwv.cn/p-107620-f2-E6B0B8E58AABE697A0E997B4E68D8FE884B8E695B0E68DAEE58886E4BAABE7BD91E7AB99E4BDBFE794A8E69599E7A88B.html)
 - [《东北往事2》剧集完整解析：演员阵容、播出时间与看点深度评测](http://wen.ucibwv.cn/p-88074-E4B89CE58C97E5BE80E4BA8B2.html)
 - [凡人修仙传极阴结局怎么选：版本差异与观众偏好深度报告](http://baike.ucibwv.cn/p-108755-f2-E587A1E4BABAE4BFAEE4BB99E4BCA0E69E81E998B4E7BB93E5B180E6808EE4B988E98089.html)
