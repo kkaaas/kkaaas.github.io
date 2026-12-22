@@ -11,6 +11,12 @@
 - [《超级倒霉日》演员表解析：卡司阵容与角色对照](https://kkaaas.github.io/p-324971.html) — [原文直达](https://gejawmb.cn/p-133336-E8B685E7BAA7E58092E99C89E697A5E6BC94E59198E8A1A8.html)
 - [可能的爱剧情解析：2023年国产爱情片常见套路与真实情感去魅指南](https://kkaaas.github.io/p-324714.html) — [原文直达](http://zhishi.puzhixinxi.xin/p-132866-E58FAFE883BDE79A84E788B1E589A7E68385E8A7A3E69E90.html)
 - [功夫女足票房全球总票房：揭秘这部华语体育片的市场表现与口碑走向](https://kkaaas.github.io/p-324569.html) — [原文直达](https://yhkcqvs.cn/p-132227-E58A9FE5A4ABE5A5B3E8B6B3E7A5A8E688BFE585A8E79083E680BBE7A5A8E688BF.html)
+- [流浪地球票房破70亿：国产科幻突围与好莱坞对标的真实成绩单](https://kkaaas.github.io/p-325009.html) — [原文直达](http://tv.srxdl.cn/p-137852-E6B581E6B5AAE59CB0E79083E7A5A8E688BF.html)
+- [禁闭岛真相：揭秘这部悬疑电影的核心设定与争议点](https://kkaaas.github.io/p-324996.html) — [原文直达](http://wen.ysaxgb.cn/p-137680-E7A681E997ADE5B29BE79C9FE79BB8E588B0E5BA95E698AFE4BB80E4B988.html)
+- [《禁闭岛》：一个被误读的‘封闭空间’真实考验，而非单纯的‘悬念堆砌’](https://kkaaas.github.io/p-324995.html) — [原文直达](http://tv.srxdl.cn/p-137681-E7A681E997ADE5B29BE794B5E5BDB1.html)
+- [《这个杀手不太冷》影评：冷面杀手背后的温情脉脉与时代隐喻](https://kkaaas.github.io/p-324994.html) — [原文直达](http://tv.jqvpre.cn/p-137678-E8BF99E4B8AAE69D80E6898BE4B88DE5A4AAE586B7E5BDB1E8AF84.html)
+- [这个杀手不太冷英文名深度解析：电影经典与同名作品的文化传递](https://kkaaas.github.io/p-324993.html) — [原文直达](http://tv.tvxwxq.cn/p-137677-E8BF99E4B8AAE69D80E6898BE4B88DE5A4AAE586B7E88BB1E69687E5908D.html)
+- [《这个杀手不太冷》普通话配音：经典重映与粤语版的深度对比体验](https://kkaaas.github.io/p-324992.html) — [原文直达](http://tv.tvxwxq.cn/p-137679-E8BF99E4B8AAE69D80E6898BE4B88DE5A4AAE586B7E699AEE9809AE8AF9DE78988.html)
 - [故土电影：被误读的乡土叙事与真实的中国基层](https://kkaaas.github.io/p-324967.html) — [原文直达](https://gejawmb.cn/p-132871-E69585E59C9FE794B5E5BDB1.html)
 - [《戴高乐之战：淬炼时代》好看吗？历史巨制的真实质感与观感复盘](https://kkaaas.github.io/p-324965.html) — [原文直达](https://gejawmb.cn/p-132869-E688B4E9AB98E4B990E4B98BE68898E6B7ACE782BCE697B6E4BBA3E5A5BDE79C8BE59097.html)
 - [以他人之名女主角是谁？揭秘电影《以他人之名》的女主角与创作背景](https://kkaaas.github.io/p-324934.html) — [原文直达](https://nnlubnv.cn/p-133319-E4BBA5E4BB96E4BABAE4B98BE5908DE5A5B3E4B8BBE8A792E698AFE8B081.html)
@@ -42,12 +48,6 @@
 - [阳光房隔热膜怎么选：避坑指南与核心参数全解析](https://kkaaas.github.io/p-324164.html) — [原文直达](https://ie7g4fj.cn/p-131348-E998B3E58589E688BFE99A94E783ADE8869CE6808EE4B988E98089.html)
 - [东京女子图鉴被删减了吗？原版与流媒体版本对比](https://kkaaas.github.io/p-324157.html) — [原文直达](https://rpkkrdu.cn/p-131267-E4B89CE4BAACE5A5B3E5AD90E59BBEE989B4E8A2ABE588A0E5878FE4BA86E59097.html)
 - [让笨蛋妹妹变聪明的方法动漫在线观看：几部高分学习向作品推荐与避坑指南](https://kkaaas.github.io/p-324131.html) — [原文直达](https://gejawmb.cn/p-131254-E8AEA9E7ACA8E89B8BE5A6B9E5A6B9E58F98E881AAE6988EE79A84E696B9E6B395E58AA8E6BCABE59CA8E7BABFE8A782E79C8B.html)
-- [Carmen是什么牌子？揭秘小众设计师品牌与常见误区](https://kkaaas.github.io/p-324123.html) — [原文直达](https://ullevam.cn/p-131300-carmenE698AFE4BB80E4B988E7898CE5AD90.html)
-- [毛驴县令16部观看顺序与红烧肉复刻指南](https://kkaaas.github.io/p-324072.html) — [原文直达](https://xdassum.cn/p-131382-E6AF9BE9A9B4E58EBFE4BBA416E983A8E8A782E79C8BE9A1BAE5BA8F.html)
-- [carmen是什么意思？揭秘好莱坞最具争议的女演员传记](https://kkaaas.github.io/p-323991.html) — [原文直达](https://lcnzwhk.cn/p-131301-carmenE698AFE4BB80E4B988E6848FE6809D.html)
-- [毛驴县令系列全集观看顺序与年代演变全解析](https://kkaaas.github.io/p-323970.html) — [原文直达](https://kqhwd.cn/p-131369-E6AF9BE9A9B4E58EBFE4BBA4E7B3BBE58897E585A8E99B86E9A1BAE5BA8F.html)
-- [《笨蛋妹妹变聪明的方法》：漫改真人化的翻车实录与观看避坑指南](https://kkaaas.github.io/p-323898.html) — [原文直达](https://pxegoda.cn/p-131249-E8AEA9E7ACA8E89B8BE5A6B9E5A6B9E58F98E881AAE6988EE79A84E696B9E6B395E59CA8E7BABFE8A782E79C8B.html)
-- [毛驴县令：从历史典故到网络梗的全景解读](https://kkaaas.github.io/p-323844.html) — [原文直达](https://tgax.cn/p-131378-E6AF9BE9A9B4E58EBFE4BBA4E4BB80E4B988E6848FE6809D.html)
 
 ## 全网合作新站与专题索引
 
@@ -80,4 +80,4 @@
 - [8x8x.info网站功能与访问指南：核心特性与使用注意事项详解](http://tool.jqvpre.cn/p-130482-8x8xinfoE7BD91E7AB99.html)
 - [战争与人：从古战场到现代冲突的生存本质重构](http://wen.jqvpre.cn/p-132051-E68898E4BA89E5928CE4BABA.html)
 - [太荒吞天诀 结局是核心亮点与细节深度解析](http://baike.jqvpre.cn/p-92305-f2-E5A4AAE88D92E5909EE5A4A9E8AF80E7BB93E5B180E698AFE8AFA6E7BB86E8A7A3E69E90.html)
-- [愚者之夜第二季有吗？官方回应与续订现状全拆解](http://tv.jqvpre.cn/p-131180-E6849AE88085E4B98BE5A49CE7ACACE4BA8CE5ADA3E69C89E59097.html)
+- [《这个杀手不太冷》影评：冷面杀手背后的温情脉脉与时代隐喻](http://tv.jqvpre.cn/p-137678-E8BF99E4B8AAE69D80E6898BE4B88DE5A4AAE586B7E5BDB1E8AF84.html)
