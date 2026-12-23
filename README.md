@@ -47,7 +47,7 @@
 - [BLG联盟之夜荣耀时刻：电竞巅峰对决背后的荣耀与争议](https://kkaaas.github.io/p-327929.html) — [原文直达](http://wen.ysaxgb.cn/p-139738-blgE88194E79B9FE4B98BE5A49CE88DA3E88080E697B6E588BBE698AFE4BB80E4B988.html)
 - [BLG全员当选年度最佳阵容：含金量与背后逻辑深度解析](https://kkaaas.github.io/p-328201.html) — [原文直达](https://ndgmrcm.cn/p-140437-blgE585A8E59198E5BD93E98089E5B9B4E5BAA6E69C80E4BDB3E998B5E5AEB9E698AFE4BB80E4B988E6848FE6809D.html)
 - [BLG全员当选年度最佳阵容是什么时候揭晓的](https://kkaaas.github.io/p-328197.html) — [原文直达](https://mfzetur.cn/p-140438-blgE585A8E59198E5BD93E98089E5B9B4E5BAA6E69C80E4BDB3E998B5E5AEB9E698AFE4BB80E4B988E697B6E58099.html)
-- [谜底里的谜题结局：电影《寂静之地》的悬念与生存法则解析](https://kkaaas.github.io/p-328117.html) — [原文直达](https://gejawmb.cn/p-140337-E8B09CE5BA95E9878CE79A84E8B09CE9A298E7BB93E5B180.html)
+- [星际穿越](https://kkaaas.github.io/p-328283.html) — [原文直达](http://tv.sxntmg.cn/p-140761-E6989FE99985E7A9BFE8B68AE7BB93E5B180E8A7A3E69E90E698AFE4BB80E4B988.html)
 
 ## 全网合作新站与专题索引
 
