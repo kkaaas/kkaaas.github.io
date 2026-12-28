@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://kkaaas.github.io/</loc><lastmod>2026-12-28</lastmod><priority>1.0</priority></url>
-  <url><loc>https://kkaaas.github.io/latest.html</loc><lastmod>2026-12-28</lastmod><priority>0.9</priority></url>
+  <url><loc>https://kkaaas.github.io/</loc><lastmod>2026-12-29</lastmod><priority>1.0</priority></url>
+  <url><loc>https://kkaaas.github.io/latest.html</loc><lastmod>2026-12-29</lastmod><priority>0.9</priority></url>
   <url><loc>https://kkaaas.github.io/ref-331835.html</loc><lastmod>2026-12-24</lastmod><priority>0.9</priority></url>
   <url><loc>https://kkaaas.github.io/ref-331760.html</loc><lastmod>2026-12-24</lastmod><priority>0.9</priority></url>
   <url><loc>https://kkaaas.github.io/ref-331681.html</loc><lastmod>2026-12-24</lastmod><priority>0.9</priority></url>
@@ -44,6 +44,7 @@
   <url><loc>https://kkaaas.github.io/p-332817.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-332816.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-332815.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://kkaaas.github.io/p-345958.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-345832.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-345831.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-340988.html</loc><lastmod>2026-12-27</lastmod><priority>0.8</priority></url>
@@ -52,9 +53,15 @@
   <url><loc>https://kkaaas.github.io/p-336938.html</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-336937.html</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-337450.html</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
+  <url><loc>https://kkaaas.github.io/p-346100.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://kkaaas.github.io/p-346099.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://kkaaas.github.io/p-346098.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-333421.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-333656.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-333655.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://kkaaas.github.io/p-346526.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://kkaaas.github.io/p-346525.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://kkaaas.github.io/p-345953.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-345889.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-341032.html</loc><lastmod>2026-12-27</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-340901.html</loc><lastmod>2026-12-27</lastmod><priority>0.8</priority></url>
@@ -66,12 +73,17 @@
   <url><loc>https://kkaaas.github.io/p-336920.html</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-339917.html</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-339916.html</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
+  <url><loc>https://kkaaas.github.io/p-346388.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-337885.html</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-337884.html</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-337883.html</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-333470.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-333469.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-333467.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://kkaaas.github.io/p-346432.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://kkaaas.github.io/p-346396.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://kkaaas.github.io/p-345955.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://kkaaas.github.io/p-345954.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-340989.html</loc><lastmod>2026-12-27</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-336306.html</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-335763.html</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
@@ -86,10 +98,12 @@
   <url><loc>https://kkaaas.github.io/p-338595.html</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-336936.html</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-342296.html</loc><lastmod>2026-12-27</lastmod><priority>0.8</priority></url>
+  <url><loc>https://kkaaas.github.io/p-346527.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-342823.html</loc><lastmod>2026-12-27</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-332931.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-339815.html</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-342364.html</loc><lastmod>2026-12-27</lastmod><priority>0.8</priority></url>
+  <url><loc>https://kkaaas.github.io/p-346491.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-343185.html</loc><lastmod>2026-12-27</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-336919.html</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-345888.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
@@ -108,18 +122,4 @@
   <url><loc>https://kkaaas.github.io/p-343250.html</loc><lastmod>2026-12-27</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-342539.html</loc><lastmod>2026-12-27</lastmod><priority>0.8</priority></url>
   <url><loc>https://kkaaas.github.io/p-338145.html</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
-  <url><loc>https://kkaaas.github.io/p-338144.html</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
-  <url><loc>https://kkaaas.github.io/p-343360.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://kkaaas.github.io/p-333985.html</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
-  <url><loc>https://kkaaas.github.io/p-333468.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
-  <url><loc>https://kkaaas.github.io/p-336987.html</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
-  <url><loc>https://kkaaas.github.io/p-336986.html</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
-  <url><loc>https://kkaaas.github.io/p-344758.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://kkaaas.github.io/p-340072.html</loc><lastmod>2026-12-27</lastmod><priority>0.8</priority></url>
-  <url><loc>https://kkaaas.github.io/p-343273.html</loc><lastmod>2026-12-27</lastmod><priority>0.8</priority></url>
-  <url><loc>https://kkaaas.github.io/p-333085.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
-  <url><loc>https://kkaaas.github.io/p-333081.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
-  <url><loc>https://kkaaas.github.io/p-334292.html</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
-  <url><loc>https://kkaaas.github.io/p-345674.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://kkaaas.github.io/p-345673.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
 </urlset>
