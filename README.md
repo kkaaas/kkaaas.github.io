@@ -41,13 +41,13 @@
 - [文件批量重命名方法：从系统自带到脚本自动化实战](https://kkaaas.github.io/p-337847.html) — [原文直达](https://hongtubaye.cn/p-52412-E69687E4BBB6E689B9E9878FE9878DE591BDE5908DE696B9E6B395.html)
 - [表格重复数据怎么查找？Excel与WPS实战去重指南](https://kkaaas.github.io/p-337845.html) — [原文直达](https://hongtubaye.cn/p-52411-E8A1A8E6A0BCE9878DE5A48DE695B0E68DAEE6808EE4B988E69FA5E689BE.html)
 - [雨伞发霉怎么清洗：区分伞布材质与霉斑成因](https://kkaaas.github.io/p-337832.html) — [原文直达](https://hnhkpa.cn/p-52408-f0-E99BA8E4BC9EE58F91E99C89E6808EE4B988E6B885E6B497.html)
+- [媒体称美军已对古巴发动军事打击 避坑了吗](https://kkaaas.github.io/p-345633.html) — [原文直达](https://fvlpkio.cn/p-165976-E5AA92E4BD93E7A7B0E7BE8EE5869BE5B7B2E5AFB9E58FA4E5B7B4E58F91E58AA8E5869BE4BA8BE68993E587BBE981BFE59D91E4BA86E59097.html)
+- [媒体称美军已对古巴发动军事打击 避坑中国](https://kkaaas.github.io/p-345436.html) — [原文直达](https://mfzetur.cn/p-165975-E5AA92E4BD93E7A7B0E7BE8EE5869BE5B7B2E5AFB9E58FA4E5B7B4E58F91E58AA8E5869BE4BA8BE68993E587BBE981BFE59D91E4B8ADE59BBD.html)
+- [媒体称美军已对古巴发动军事打击怎么办：谣言辟谣与实际军事实力分析](https://kkaaas.github.io/p-345349.html) — [原文直达](https://jouvy.cn/p-165601-E5AA92E4BD93E7A7B0E7BE8EE5869BE5B7B2E5AFB9E58FA4E5B7B4E58F91E58AA8E5869BE4BA8BE68993E587BBE6808EE4B988E58A9E.html)
 - [绿龙官宣下放zont1x，玩家必看的避坑攻略详解](https://kkaaas.github.io/p-336985.html) — [原文直达](http://wen.xgobab.cn/p-152831-E7BBBFE9BE99E5AE98E5AEA3E4B88BE694BEzont1xE981BFE59D91E694BBE795A5.html)
 - [绿龙官宣下放zont1x避坑指南：真实配置与性能测评实测](https://kkaaas.github.io/p-336983.html) — [原文直达](http://wen.engfbu.cn/p-152830-E7BBBFE9BE99E5AE98E5AEA3E4B88BE694BEzont1xE981BFE59D91E4BA86E59097.html)
 - [内存市场反转买方开始出货怎么办？实战避坑与价格走势分析](https://kkaaas.github.io/p-340007.html) — [原文直达](https://ullevam.cn/p-158037-E58685E5AD98E5B882E59CBAE58F8DE8BDACE4B9B0E696B9E5BC80E5A78BE587BAE8B4A7E6808EE4B988E58A9E.html)
 - [bin续约仪式嘉宾寄语心理原因深度解读：从职业规划到情感表达的全景分析](https://kkaaas.github.io/p-332817.html) — [原文直达](http://wen.ucibwv.cn/p-145595-binE7BBADE7BAA6E4BBAAE5BC8FE59889E5AEBEE5AF84E8AFADE5BF83E79086E58E9FE59BA0E698AFE4BB80E4B988E6848FE6809D.html)
-- [bin续约仪式嘉宾寄语 心理原因怎么写：核心逻辑与避坑指南](https://kkaaas.github.io/p-332816.html) — [原文直达](http://wen.sxntmg.cn/p-145596-binE7BBADE7BAA6E4BBAAE5BC8FE59889E5AEBEE5AF84E8AFADE5BF83E79086E58E9FE59BA0E6808EE4B988E58699.html)
-- [bin续约仪式嘉宾寄语背后：心理博弈与传递的真实逻辑](https://kkaaas.github.io/p-332815.html) — [原文直达](http://wen.ucibwv.cn/p-145597-binE7BBADE7BAA6E4BBAAE5BC8FE59889E5AEBEE5AF84E8AFADE5BF83E79086E58E9FE59BA0E698AFE4BB80E4B988.html)
-- [大尊搜魂秦牧遭反噬心理原因是什么?牧神记深度拆解](https://kkaaas.github.io/p-340988.html) — [原文直达](https://cormp.cn/p-159919-E5A4A7E5B08AE6909CE9AD82E7A7A6E789A7E981ADE58F8DE599ACE5BF83E79086E58E9FE59BA0E698AFE4BB80E4B988.html)
 
 ## 全网合作新站与专题索引
 
