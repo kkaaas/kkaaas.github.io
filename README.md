@@ -1,6 +1,6 @@
 # 全网热门影视、实用工具与生活攻略精选导航
 
-> 每日同步全网高热度影视剧集解析、免费在线计算工具、生活避坑指南与家常菜谱权威合集。（自动同步更新于 **2026-12-31**）
+> 每日同步全网高热度影视剧集解析、免费在线计算工具、生活避坑指南与家常菜谱权威合集。（自动同步更新于 **2027-01-01**）
 
 - 在线网页版直达：**[https://kkaaas.github.io/](https://kkaaas.github.io/)**
 - 最新收录与新站导航：**[https://kkaaas.github.io/latest.html](https://kkaaas.github.io/latest.html)**
@@ -42,12 +42,12 @@
 - [文件批量重命名方法：从系统自带到脚本自动化实战](https://kkaaas.github.io/p-337847.html) — [原文直达](https://hongtubaye.cn/p-52412-E69687E4BBB6E689B9E9878FE9878DE591BDE5908DE696B9E6B395.html)
 - [表格重复数据怎么查找？Excel与WPS实战去重指南](https://kkaaas.github.io/p-337845.html) — [原文直达](https://hongtubaye.cn/p-52411-E8A1A8E6A0BCE9878DE5A48DE695B0E68DAEE6808EE4B988E69FA5E689BE.html)
 - [雨伞发霉怎么清洗：区分伞布材质与霉斑成因](https://kkaaas.github.io/p-337832.html) — [原文直达](https://hnhkpa.cn/p-52408-f0-E99BA8E4BC9EE58F91E99C89E6808EE4B988E6B885E6B497.html)
+- [黄霄云开嗓把我送回索拉里斯：原因分析与解决办法](https://kkaaas.github.io/p-356275.html) — [原文直达](https://iaqfylu.cn/p-177944-E9BB84E99C84E99BB2E5BC80E59793E68A8AE68891E98081E59B9EE7B4A2E68B89E9878CE696AFE6808EE4B988E8A7A3E586B3E591A2.html)
+- [黄霄云开嗓《把我送回索拉里斯》：心理暗线与歌剧张力的真实解读](https://kkaaas.github.io/p-356270.html) — [原文直达](https://kmwht.cn/p-177942-E9BB84E99C84E99BB2E5BC80E59793E68A8AE68891E98081E59B9EE7B4A2E68B89E9878CE696AFE5BF83E79086E58E9FE59BA0E698AFE4BB80E4B988.html)
+- [黄霄云开嗓把我送回索拉利斯攻略：听感与系统体验全拆解](https://kkaaas.github.io/p-356269.html) — [原文直达](https://ezsnjlp.cn/p-177943-E9BB84E99C84E99BB2E5BC80E59793E68A8AE68891E98081E59B9EE7B4A2E68B89E9878CE696AFE694BBE795A5.html)
 - [重庆狼队北京WB心理原因是什么：LPL赛场两大劲旅心态差异深度解析](https://kkaaas.github.io/p-352894.html) — [原文直达](https://bpaukay.cn/p-173498-E9878DE5BA86E78BBCE9989FE58C97E4BAACwbE5BF83E79086E58E9FE59BA0E698AFE4BB80E4B988.html)
 - [媒体称美军已对古巴发动军事打击 避坑了吗](https://kkaaas.github.io/p-345633.html) — [原文直达](https://fvlpkio.cn/p-165976-E5AA92E4BD93E7A7B0E7BE8EE5869BE5B7B2E5AFB9E58FA4E5B7B4E58F91E58AA8E5869BE4BA8BE68993E587BBE981BFE59D91E4BA86E59097.html)
 - [媒体称美军已对古巴发动军事打击 避坑中国](https://kkaaas.github.io/p-345436.html) — [原文直达](https://mfzetur.cn/p-165975-E5AA92E4BD93E7A7B0E7BE8EE5869BE5B7B2E5AFB9E58FA4E5B7B4E58F91E58AA8E5869BE4BA8BE68993E587BBE981BFE59D91E4B8ADE59BBD.html)
-- [媒体称美军已对古巴发动军事打击怎么办：谣言辟谣与实际军事实力分析](https://kkaaas.github.io/p-345349.html) — [原文直达](https://jouvy.cn/p-165601-E5AA92E4BD93E7A7B0E7BE8EE5869BE5B7B2E5AFB9E58FA4E5B7B4E58F91E58AA8E5869BE4BA8BE68993E587BBE6808EE4B988E58A9E.html)
-- [绿龙官宣下放zont1x，玩家必看的避坑攻略详解](https://kkaaas.github.io/p-336985.html) — [原文直达](http://wen.xgobab.cn/p-152831-E7BBBFE9BE99E5AE98E5AEA3E4B88BE694BEzont1xE981BFE59D91E694BBE795A5.html)
-- [绿龙官宣下放zont1x避坑指南：真实配置与性能测评实测](https://kkaaas.github.io/p-336983.html) — [原文直达](http://wen.engfbu.cn/p-152830-E7BBBFE9BE99E5AE98E5AEA3E4B88BE694BEzont1xE981BFE59D91E4BA86E59097.html)
 
 ## 全网合作新站与专题索引
 
@@ -67,10 +67,10 @@
 - [公积金封存后怎么提取2026最新解答线上办理路径](http://wen.xgobab.cn/wap/article/20260606.shtml)
 - [2024个人所得税退税条件常见问题解答](http://wen.xgobab.cn/m/article/20261205.shtml)
 - [高铁改签手续费太贵了？搞清规则其实能省不少](https://ezsnjlp.cn/hu5xa/8cn8rl.shtml)
-- [颐和园 电影在线观看测评：常见坑盘点（2026实用教程）](https://dwewygo.cn/p-32200-f0-E9A290E5928CE59BADE794B5E5BDB1E59CA8E7BABFE8A782E79C8B.html)
 - [逼逼网站真实使用体验与功能深度评测：为什么它能成为行业内的热门选择](https://tyvmmpa.cn/p-135996-E980BCE980BCE7BD91E7AB99.html)
-- [我要操死你对比：一句台词的失控与克制](https://um1h7w.cn/p-65474-f0-E68891E8A681E6938DE6ADBBE4BDA0.html)
+- [颐和园 电影在线观看测评：常见坑盘点（2026实用教程）](https://dwewygo.cn/p-32200-f0-E9A290E5928CE59BADE794B5E5BDB1E59CA8E7BABFE8A782E79C8B.html)
 - [2027手机数据免费恢复新工具实测：三大真实功能解析](http://tool.engfbu.cn/rwbml/ilnv4fp5.shtml)
+- [我要操死你对比：一句台词的失控与克制](https://um1h7w.cn/p-65474-f0-E68891E8A681E6938DE6ADBBE4BDA0.html)
 - [欧美日韩国怎么分：别再按地理硬套【2027核心要点整理】](https://jciertu.cn/p-3413-E6ACA7E7BE8EE697A5E99FA9E59BBD.html)
 - [老公用力操我是什么？先厘清意思与边界](https://qqsyzy.cn/play/106206/5/16.html)
 - [被窝电影攻略：不同观影方式怎么选](https://qqsyzy.cn/play/110172/1/2.html)
