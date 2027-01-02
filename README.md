@@ -42,12 +42,12 @@
 - [文件批量重命名方法：从系统自带到脚本自动化实战](https://kkaaas.github.io/p-337847.html) — [原文直达](https://hongtubaye.cn/p-52412-E69687E4BBB6E689B9E9878FE9878DE591BDE5908DE696B9E6B395.html)
 - [表格重复数据怎么查找？Excel与WPS实战去重指南](https://kkaaas.github.io/p-337845.html) — [原文直达](https://hongtubaye.cn/p-52411-E8A1A8E6A0BCE9878DE5A48DE695B0E68DAEE6808EE4B988E69FA5E689BE.html)
 - [雨伞发霉怎么清洗：区分伞布材质与霉斑成因](https://kkaaas.github.io/p-337832.html) — [原文直达](https://hnhkpa.cn/p-52408-f0-E99BA8E4BC9EE58F91E99C89E6808EE4B988E6B885E6B497.html)
+- [白银之城红蔷薇角色PV心理原因深度复盘：从设定到情感的完整解析](https://kkaaas.github.io/p-361295.html) — [原文直达](https://fjcnejs.cn/p-182678-E799BDE993B6E4B98BE59F8EE7BAA2E894B7E89687E8A792E889B2pvE5BF83E79086E58E9FE59BA0E698AFE4BB80E4B988.html)
 - [白银之城红蔷薇角色PV心理原因深度解析：设定逻辑与观众认知的冲突点](https://kkaaas.github.io/p-360418.html) — [原文直达](https://zfpfzdj.cn/p-182679-E799BDE993B6E4B98BE59F8EE7BAA2E894B7E89687E8A792E889B2pvE5BF83E79086E58E9FE59BA0E698AFE4BB80E4B988.html)
 - [《白银之城》红蔷薇PV心理原因深度复盘：从设定冲突到观感落差的真实分析](https://kkaaas.github.io/p-360416.html) — [原文直达](https://zfpfzdj.cn/p-182677-E799BDE993B6E4B98BE59F8EE7BAA2E894B7E89687E8A792E889B2pvE5BF83E79086E58E9FE59BA0E58886E69E90.html)
 - [ksg深圳dyg避坑指南：从选址到验收的实操细节与常见误区](https://kkaaas.github.io/p-358765.html) — [原文直达](https://safkvjq.cn/p-180795-ksgE6B7B1E59CB3dygE981BFE59D91E68C87E58D97.html)
 - [格瑞的过去全是刀子，心理创伤叙事为何让人上头](https://kkaaas.github.io/p-357313.html) — [原文直达](https://bnevegr.cn/p-179401-E6A0BCE7919EE79A84E8BF87E58EBBE585A8E698AFE58880E5AD90E5BF83E79086E58E9FE59BA0E698AF.html)
 - [格瑞的过去全是刀子心理学原因是什么：揭秘该作品中隐藏的创伤投射与叙事逻辑](https://kkaaas.github.io/p-357312.html) — [原文直达](https://cormp.cn/p-179402-E6A0BCE7919EE79A84E8BF87E58EBBE585A8E698AFE58880E5AD90E5BF83E79086E5ADA6E58E9FE59BA0E698AFE4BB80E4B988.html)
-- [格瑞的过去全是刀子：心理创伤的真实成因与自我和解之路](https://kkaaas.github.io/p-357311.html) — [原文直达](https://cormp.cn/p-179400-E6A0BCE7919EE79A84E8BF87E58EBBE585A8E698AFE58880E5AD90E5BF83E79086E58E9FE59BA0E698AFE4BB80E4B988.html)
 
 ## 全网合作新站与专题索引
 
@@ -75,10 +75,10 @@
 - [老公用力操我是什么？先厘清意思与边界](https://qqsyzy.cn/play/106206/5/16.html)
 - [被窝电影攻略：不同观影方式怎么选](https://qqsyzy.cn/play/110172/1/2.html)
 - [捷克街头搭讪是什么？逐项看懂边界](https://cusbbdx.cn/p-33066-f1-E68DB7E5858BE8A197E5A4B4E690ADE8AEAA.html)
-- [草船借箭这个典故与哪位历史人物有关：诸葛亮与孙权的真实博弈](https://vdfpbmu.cn/p-179650-E88D89E888B9E5809FE7AEADE8BF99E4B8AAE585B8E69585E4B88EE593AAE4BD8DE58E86E58FB2E4BABAE789A9E69C89E585B3.html)
-- [锂离子电池的工作原理及电化学方程式详解：从实验室原理到实际应用全景](https://vdfpbmu.cn/p-179647-E99482E7A6BBE5AD90E794B5E6B1A0E79A84E5B7A5E4BD9CE58E9FE79086E58F8AE794B5E58C96E5ADA6E696B9E7A88BE5BC8F.html)
-- [铅酸蓄电池原理化学方程式及充放电原理深度解析：正负极化学反应全链路](https://vdfpbmu.cn/p-179648-E99385E985B8E89384E794B5E6B1A0E58E9FE79086E58C96E5ADA6E696B9E7A88BE5BC8FE58F8AE58585E694BEE794B5E58E9FE79086.html)
-- [什么cpu和显卡最适合玩游戏？2024年装机实战指南](http://tool.xgobab.cn/p-181526-E4BB80E4B988cpuE5928CE698BEE58DA1E69C80E98082E59088E78EA9E6B8B8E6888F.html)
-- [Excel表格怎么自动更新序号：遇到行插入、删除自动递增的实操技巧](http://tool.xgobab.cn/p-181537-ExcelE8A1A8E6A0BCE6808EE4B988E887AAE58AA8E69BB4E696B0E5BA8FE58FB7.html)
-- [显卡和CPU哪个更影响游戏性能：实测对比分析与选购避坑指南](http://tool.xgobab.cn/p-181527-E698BEE58DA1E5928CCPUE593AAE4B8AAE69BB4E5BDB1E5938DE6B8B8E6888FE680A7E883BD.html)
+- [女儿是爸爸这辈子的小情人：综艺梗背后的亲子关系真相](http://zhishi.puzhixinxi.xin/p-111810-E5A5B3E584BFE698AFE788B8E788B8E8BF99E8BE88E5AD90E79A84E5B08FE68385E4BABA.html)
+- [丝绸之路历史由来与百科全书式简介：东西方文明的跨世纪连接](https://ldijz.cn/p-180784-E4B89DE7BBB8E4B98BE8B7AFE58E86E58FB2E794B1E69DA5E799BEE7A791E7AE80E4BB8B.html)
+- [负荆请罪成语故事百科简介：典故由来与典型解读](https://ldijz.cn/p-181765-E8B49FE88D86E8AFB7E7BDAAE68890E8AFADE69585E4BA8BE799BEE7A791E7AE80E4BB8B.html)
+- [《穆赫兰道》梦境与现实的区别：看完这部电影我才明白的几个关键点](https://kmwht.cn/p-177524-E7A986E8B5ABE585B0E98193E6A2A6E5A283E5928CE78EB0E5AE9EE79A84E58CBAE588AB.html)
+- [音频降噪处理软件在线使用的底层逻辑与工具选型](https://duzvoiz.cn/p-160959-E99FB3E9A291E9998DE599AAE5A484E79086E8BDAFE4BBB6E59CA8E7BABFE4BDBFE794A8.html)
+- [班味十足的人是什么性格？拆解职场气质背后的五种真实画像](https://kmwht.cn/p-165866-E78FADE591B3E58D81E8B6B3E79A84E4BABAE698AFE4BB80E4B988E680A7E6A0BC.html)
 
